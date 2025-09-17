@@ -1,0 +1,23 @@
+.blu{
+    background-color: rgb(7, 173, 173);
+}
+.chiaro{
+    background-color: aqua;
+}
+.grigio{
+    color: gray;
+}
+
+.logo{
+    position: relative;
+    top: 50%;
+    left: 10%;
+    transform: translate(-50, -50);
+    width: 200px;
+    height: auto;
+}
+.sfondo{
+    width: 100%;
+    height: auto;
+    display: block;
+}
